@@ -42,6 +42,12 @@
           "git"
           "push"
         ];
+        restack = [
+          "rebase"
+          "-b"
+          "bookmarks() & mutable()"
+          "-o"
+        ];
         si = [
           "squash"
           "--interactive"
