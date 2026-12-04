@@ -1,5 +1,6 @@
 {
   pkgs,
+  lib,
   ...
 }:
 {
@@ -71,7 +72,7 @@
       column.ui = "auto";
       commit = {
         cleanup = "scissors";
-        gpgsign = true;
+        gpgsign = lib.mkDefault true;
       };
       core = {
         compression = 0;
@@ -116,7 +117,7 @@
       };
       user = {
         name = "Weihang Lo";
-        email = "me@weihanglo.tw";
+        email = lib.mkDefault "me@weihanglo.tw";
         signingkey = "CE332572CAB157E9";
       };
     };

@@ -1,4 +1,5 @@
 {
+  lib,
   ...
 }:
 {
@@ -89,7 +90,7 @@
       };
       signing = {
         behavior = "drop";
-        backend = "gpg";
+        backend = lib.mkDefault "gpg";
         key = "CE332572CAB157E9";
       };
       revsets = {
