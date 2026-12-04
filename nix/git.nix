@@ -33,7 +33,6 @@
       "__pycache__"
     ];
     includes = [
-      { path = ../config/git/gitconfig; }
       {
         path =
           let
@@ -48,6 +47,79 @@
       }
     ];
     lfs.enable = true;
+    settings = {
+      alias = {
+        br = "branch -vv";
+        ci = "commit -v";
+        co = "checkout";
+        cp = "cherry-pick";
+        lg = "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)'";
+        pl = "pull";
+        rb = "rebase";
+        sm = "submodule";
+        ss = "stash";
+        st = "status -sb";
+        sw = "switch";
+        wt = "worktree";
+      };
+      color = {
+        diff = true;
+        interactive = true;
+        status = true;
+        ui = true;
+      };
+      column.ui = "auto";
+      commit = {
+        cleanup = "scissors";
+        gpgsign = true;
+      };
+      core = {
+        compression = 0;
+        editor = "nvim";
+        pager = "delta";
+        preloadIndex = true;
+      };
+      diff = {
+        colorMoved = "default";
+        renames = "copies";
+      };
+      difftool.prompt = false;
+      fetch = {
+        prune = true;
+        pruneTags = true;
+      };
+      gpg.format = "openpgp";
+      init.defaultBranch = "main";
+      log = {
+        follow = true;
+        date = "iso8601-strict";
+      };
+      merge = {
+        tool = "nvim";
+        conflictstyle = "zdiff3";
+      };
+      mergetool = {
+        keepBackup = false;
+        prompt = true;
+        nvim.cmd = "nvim -d $LOCAL $REMOTE $MERGED -c '$wincmd w' -c 'wincmd J'";
+        nvimdiff.cmd = "nvim -d $LOCAL $BASE $REMOTE $MERGED -c '$wincmd w' -c 'wincmd J'";
+      };
+      pager.difftool = true;
+      pull = {
+        ff = "only";
+        rebase = true;
+      };
+      rerere.enabled = true;
+      rebase = {
+        autoSquash = true;
+        updateRefs = true;
+      };
+      user = {
+        name = "Weihang Lo";
+        email = "me@weihanglo.tw";
+        signingkey = "CE332572CAB157E9";
+      };
+    };
     settings.delta = {
       features = "catppuccin-latte";
       # There might not be any application to open hyperlinks on Linux.
