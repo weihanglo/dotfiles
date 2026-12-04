@@ -27,6 +27,9 @@
       ];
 
       flake = {
+        # For layering another flake's modules on top of this configuration.
+        homeModules.default = ./nix/home.nix;
+
         darwinConfigurations.whlo = nix-darwin.lib.darwinSystem {
           modules = [ ./nix/darwin.nix ];
         };
