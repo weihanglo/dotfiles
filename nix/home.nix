@@ -45,7 +45,6 @@
   home.language.base = "en_US.UTF-8";
 
   home.sessionPath = [
-    "${config.home.homeDirectory}/.toolbox/bin"
     "${config.home.homeDirectory}/.local/bin"
     "${config.home.homeDirectory}/.cargo/bin"
   ];
