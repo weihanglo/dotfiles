@@ -37,7 +37,7 @@
   * Public API documentation should describe observable contracts, not incidental implementation details.
   * Keep succinct where possible; narrative goes in the commit message
 * If asked, put design docs under the `.design-docs/` directory
-* For the full commit/PR philosophy, see: <https://epage.github.io/blog/dev/pr-style/>
+* For the full commit/PR philosophy, see: <https://epage.github.io/dev/pr-style>
 
 ---
 
